@@ -24,7 +24,7 @@ mkdir -p /etc/arcnode
 # The order a per-order ISO carries (late_command copied /cdrom/order). The
 # generic base ISO has none; the wizard's Site page says where to get one.
 if [ -d /root/arcnode-order ]; then
-  cp -r /root/arcnode-order /etc/arcnode/order
+  cp -R /root/arcnode-order /etc/arcnode/order
 fi
 
 echo "==> [1/9] Preparing apt (cdrom fix) and updating"
@@ -120,7 +120,7 @@ mkdir -p /opt/arcnode
 install -m 0644 /root/arcnode-phases/credentials.template.xml /opt/arcnode/credentials.template.xml
 install -m 0644 /root/arcnode-phases/docker-compose.yaml /opt/arcnode/docker-compose.yaml
 mkdir -p /usr/local/share/arcnode
-cp -r /root/arcnode-phases/test-order /usr/local/share/arcnode/test-order
+cp -R /root/arcnode-phases/test-order /usr/local/share/arcnode/test-order
 
 echo "==> [9/9] Writing MOTD"
 sh /root/arcnode-phases/motd.sh

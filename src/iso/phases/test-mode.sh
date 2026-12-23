@@ -35,7 +35,7 @@ sed -i \
 # A box from the generic base ISO has no order (a per-order ISO carries
 # one) — give it the test site's: 1 compute module + 1 BESS module.
 if [ ! -d /etc/arcnode/order ]; then
-  cp -r /usr/local/share/arcnode/test-order /etc/arcnode/order
+  cp -R /usr/local/share/arcnode/test-order /etc/arcnode/order
 fi
 systemctl restart arcnode-wizard
 
